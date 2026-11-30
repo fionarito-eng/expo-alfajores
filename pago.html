@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finalizar Compra - Expo Alfajores Argentinos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- navegacion -->
+  <header class="navegacion">
+    <a href="https://www.larural.com.ar" target="_blank" class="logo">
+      <strong>LA RURAL</strong><br>
+      <span>PREDIO FERIAL BUENOS AIRES</span>
+    </a>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-icono" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="menu-nav">
+      <ul>
+        <li><a href="index.html#inicio">INICIO</a></li>
+        <li><a href="index.html#evento">EVENTO</a></li>
+        <li><a href="index.html#que-es">¿QUÉ ES?</a></li>
+        <li><a href="index.html#info-importante">INFO</a></li>
+        <li><a href="index.html#expositores">EXPOSITORES</a></li>
+        <li><a href="index.html#dudas">DUDAS</a></li>
+        <li><a href="tienda.html">TIENDA</a></li>
+        <li><a href="historial.html">MIS ÓRDENES</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- encabezado pasarela -->
+  <section class="seccion pago-encabezado">
+    <h1 class="tienda-titulo">FINALIZAR <em>COMPRA</em></h1>
+    <p class="tienda-bajada">COMPLETÁ LOS SIGUIENTES PASOS PARA SIMULAR TU RESERVA DE ENTRADAS Y PRODUCTOS OFICIALES.</p>
+
+    <!-- barra visual de 3 pasos -->
+    <div class="pasos-barra">
+      <div class="paso-indicador activo">
+        <span class="paso-numero">1</span>
+        <span class="paso-texto">DATOS PERSONALES</span>
+      </div>
+      <div class="paso-linea"></div>
+      <div class="paso-indicador activo">
+        <span class="paso-numero">2</span>
+        <span class="paso-texto">INFORMACIÓN DE PAGO</span>
+      </div>
+      <div class="paso-linea"></div>
+      <div class="paso-indicador activo">
+        <span class="paso-numero">3</span>
+        <span class="paso-texto">CONFIRMACIÓN</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- contenido de los 3 pasos -->
+  <section class="seccion pago-contenido">
+    <div class="pasos-grid">
+
+      <!-- PASO 1: datos personales -->
+      <article class="paso-card">
+        <span class="producto-etiqueta">PASO 01</span>
+        <h3>DATOS PERSONALES</h3>
+        <p class="paso-subtitulo">Ingresá tus datos para enviarte tus entradas o comprobante de retiro.</p>
+
+        <form class="pago-form">
+          <label>NOMBRE Y APELLIDO</label>
+          <input type="text" placeholder="Ej: Camila Fernández">
+
+          <label>CORREO ELECTRÓNICO</label>
+          <input type="email" placeholder="Ej: camila@email.com">
+
+          <label>TELÉFONO DE CONTACTO</label>
+          <input type="tel" placeholder="Ej: 11 5432-1098">
+
+          <label>DIRECCIÓN / LOCALIDAD</label>
+          <input type="text" placeholder="Ej: Av. Cabildo 2450, CABA">
+        </form>
+      </article>
+
+      <!-- PASO 2: informacion del pago -->
+      <article class="paso-card">
+        <span class="producto-etiqueta">PASO 02</span>
+        <h3>INFORMACIÓN DE PAGO</h3>
+        <p class="paso-subtitulo">Elegí tu medio de pago preferido para abonar la compra.</p>
+
+        <div class="metodos-pago">
+          <label class="metodo-opcion seleccionado">
+            <input type="radio" name="metodo" checked>
+            <span>Tarjeta de Crédito / Débito</span>
+          </label>
+          <label class="metodo-opcion">
+            <input type="radio" name="metodo">
+            <span>Mercado Pago</span>
+          </label>
+          <label class="metodo-opcion">
+            <input type="radio" name="metodo">
+            <span>Transferencia Bancaria</span>
+          </label>
+        </div>
+
+        <form class="pago-form">
+          <label>NÚMERO DE TARJETA</label>
+          <input type="text" id="input-tarjeta" inputmode="numeric" maxlength="19" placeholder="•••• •••• •••• ••••">
+
+          <label>TITULAR DE LA TARJETA</label>
+          <input type="text" placeholder="COMO FIGURA EN LA TARJETA">
+
+          <div class="pago-fila-doble">
+            <div>
+              <label>VENCIMIENTO</label>
+              <input type="text" id="input-vencimiento" inputmode="numeric" maxlength="5" placeholder="MM/AA">
+            </div>
+            <div>
+              <label>CÓDIGO CVV</label>
+              <input type="password" id="input-cvv" inputmode="numeric" maxlength="3" placeholder="•••">
+            </div>
+          </div>
+        </form>
+      </article>
+
+      <!-- PASO 3: confirmación del pedido -->
+      <article class="paso-card paso-card-confirmacion">
+        <span class="producto-etiqueta">PASO 03</span>
+        <h3>CONFIRMACIÓN DEL PEDIDO</h3>
+        <p class="paso-subtitulo">Revisá el detalle de tu orden antes de finalizar.</p>
+
+        <div class="resumen-pedido">
+          <div class="resumen-fila">
+            <span>Producto</span>
+            <strong id="resumen-producto">Pack Entradas 2 x $10.000</strong>
+          </div>
+          <div class="resumen-fila">
+            <span>Jornada</span>
+            <strong id="resumen-jornada">Sábado 3 de Octubre</strong>
+          </div>
+          <div class="resumen-fila">
+            <span>Modalidad</span>
+            <strong id="resumen-modalidad">E-Ticket Digital (QR)</strong>
+          </div>
+          <div class="resumen-fila">
+            <span>Medio de pago</span>
+            <strong id="resumen-pago">Tarjeta de Crédito / Débito</strong>
+          </div>
+          <hr class="resumen-divisor">
+          <div class="resumen-fila resumen-total">
+            <span>TOTAL A PAGAR</span>
+            <strong id="resumen-total">$10.000</strong>
+          </div>
+        </div>
+
+        <a href="historial.html" class="boton-ovalado boton-tienda boton-confirmar">CONFIRMAR PEDIDO</a>
+        <a href="tienda.html" class="link-volver">← Volver a la tienda</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="pie-pagina">
+    <p>Expo Alfajores Argentinos - La Rural 2026</p>
+    <p>Contacto: info@expoalfajores.com.ar | Tel: (011) 4567-8900</p>
+  </footer>
+
+  <script>
+    // Cierre automatico del menu hamburguesa
+    document.querySelectorAll('.menu-nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('menu-toggle').checked = false;
+      });
+    });
+
+    // Carga en el Paso 03 el producto seleccionado en tienda.html
+    const productoGuardado = localStorage.getItem('expo_producto');
+    if (productoGuardado) {
+      const prod = JSON.parse(productoGuardado);
+      document.getElementById('resumen-producto').textContent = prod.nombre;
+      document.getElementById('resumen-total').textContent = prod.precio;
+
+      const titulo = prod.nombre.toUpperCase();
+      if (titulo.includes('PASE FULL')) {
+        document.getElementById('resumen-jornada').textContent = '3 y 4 de Octubre (Ambos días)';
+        document.getElementById('resumen-modalidad').textContent = 'E-Ticket + Retiro en Stand';
+      } else if (titulo.includes('CAJA') || titulo.includes('SELECCIÓN')) {
+        document.getElementById('resumen-jornada').textContent = '3 y 4 de Octubre';
+        document.getElementById('resumen-modalidad').textContent = 'Retiro en Stand Oficial (Pab. 8)';
+      } else if (titulo.includes('WORKSHOP')) {
+        document.getElementById('resumen-jornada').textContent = 'Domingo 4 de Octubre - 15:00 hs';
+        document.getElementById('resumen-modalidad').textContent = 'Acreditación Presencial + Kit';
+      } else {
+        document.getElementById('resumen-jornada').textContent = 'Sábado 3 o Domingo 4 de Octubre';
+        document.getElementById('resumen-modalidad').textContent = 'E-Ticket Digital (QR)';
+      }
+    }
+    
+    // Tarjeta: solo numeros, maximo 16, divididos de a 4 y actualiza el Paso 03
+    const inputTarjeta = document.getElementById('input-tarjeta');
+    const resumenPago = document.getElementById('resumen-pago');
+
+    inputTarjeta.addEventListener('input', (e) => {
+      let valor = e.target.value.replace(/\D/g, '').slice(0, 16);
+      e.target.value = valor.replace(/(\d{4})(?=\d)/g, '$1 ');
+
+      if (valor.length >= 4) {
+        resumenPago.textContent = 'Tarjeta terminada en ' + valor.slice(-4);
+      } else {
+        resumenPago.textContent = 'Tarjeta de Crédito / Débito';
+      }
+    });
+
+    // Vencimiento: 2 numeros + "/" automatico + 2 numeros
+    const inputVencimiento = document.getElementById('input-vencimiento');
+    inputVencimiento.addEventListener('input', (e) => {
+      let valor = e.target.value.replace(/\D/g, '').slice(0, 4);
+      if (valor.length > 2) {
+        valor = valor.slice(0, 2) + '/' + valor.slice(2);
+      }
+      e.target.value = valor;
+    });
+
+    // CVV: solo numeros, maximo 3
+    const inputCvv = document.getElementById('input-cvv');
+    inputCvv.addEventListener('input', (e) => {
+      e.target.value = e.target.value.replace(/\D/g, '').slice(0, 3);
+    });
+  </script>
+
+</body>
+</html>
