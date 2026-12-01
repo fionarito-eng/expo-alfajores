@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Oficial - Expo Alfajores Argentinos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- navegacion -->
+  <header class="navegacion">
+    <a href="https://www.larural.com.ar" target="_blank" class="logo">
+      <strong>LA RURAL</strong><br>
+      <span>PREDIO FERIAL BUENOS AIRES</span>
+    </a>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-icono" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="menu-nav">
+      <ul>
+        <li><a href="index.html#inicio">INICIO</a></li>
+        <li><a href="index.html#evento">EVENTO</a></li>
+        <li><a href="index.html#que-es">¿QUÉ ES?</a></li>
+        <li><a href="index.html#info-importante">INFO</a></li>
+        <li><a href="index.html#expositores">EXPOSITORES</a></li>
+        <li><a href="index.html#dudas">DUDAS</a></li>
+        <li><a href="tienda.html">TIENDA</a></li>
+        <li><a href="historial.html">MIS ÓRDENES</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- encabezado tienda -->
+  <section class="seccion tienda-encabezado">
+    <h1 class="tienda-titulo">TIENDA <em>OFICIAL</em></h1>
+    <p class="tienda-bajada">ASEGURÁ TU ENTRADA ANTICIPADA O RESERVÁ NUESTRAS CAJAS DEGUSTACIÓN Y EXPERIENCIAS EXCLUSIVAS PARA RETIRAR EN EL PREDIO.</p>
+
+    <!-- ampliacion de linea de productos -->
+    <div class="tienda-info-linea">
+      <div class="info-linea-item">
+        <h3>ENTRADAS Y PASES</h3>
+        <p>Acceso general por jornada con degustación libre en stands y pase prioritario a clases magistrales de pastelería regional.</p>
+      </div>
+      <div class="info-linea-item">
+        <h3>CAJAS DEGUSTACIÓN</h3>
+        <p>Selección curada de alfajores artesanales premiados de Córdoba, Mar del Plata, Patagonia y el Norte Argentino.</p>
+      </div>
+      <div class="info-linea-item">
+        <h3>EXPERIENCIAS Y KITS</h3>
+        <p>Combos especiales con recetario oficial de la Expo, voucher de consumo en stands y merchandising conmemorativo 2026.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- catalogo de productos -->
+  <section class="seccion tienda-catalogo">
+    <div class="productos-grid">
+
+      <!-- producto 1 -->
+      <article class="producto-card">
+        <span class="producto-etiqueta">ENTRADA</span>
+        <div class="producto-img-box">
+          <img src="img/entrada general.jpeg" alt="Entrada General">
+        </div>
+        <h3>ENTRADA GENERAL (1 DÍA)</h3>
+        <p class="producto-desc">Válida para sábado 3 o domingo 4 de octubre. Incluye recorrido por todos los stands y acceso a charlas.</p>
+        <p class="producto-precio">$6.000</p>
+        <a href="pago.html" class="boton-ovalado boton-tienda">COMPRAR</a>
+      </article>
+
+      <!-- producto 2 -->
+      <article class="producto-card">
+        <span class="producto-etiqueta">PROMO DESTACADA</span>
+        <div class="producto-img-box">
+          <img src="img/pack entrada x2.jpeg" alt="Promo Entradas 2x10000">
+        </div>
+        <h3>PACK ENTRADAS 2 X $10.000</h3>
+        <p class="producto-desc">Dos entradas generales para disfrutar la feria acompañado en cualquiera de las dos jornadas.</p>
+        <p class="producto-precio">$10.000</p>
+        <a href="pago.html" class="boton-ovalado boton-tienda">COMPRAR</a>
+      </article>
+
+      <!-- producto 3 -->
+      <article class="producto-card">
+        <span class="producto-etiqueta">EXPERIENCIA VIP</span>
+        <div class="producto-img-box">
+          <img src="img/pack 6 unidades.jpeg" alt="Pase Full + Caja Degustación">
+        </div>
+        <h3>PASE FULL + CAJA DEGUSTACIÓN</h3>
+        <p class="producto-desc">Entrada para los 2 días de expo, ubicación preferencial en clases en vivo y caja de 6 alfajores.</p>
+        <p class="producto-precio">$18.500</p>
+        <a href="pago.html" class="boton-ovalado boton-tienda">COMPRAR</a>
+      </article>
+
+      <!-- producto 4 -->
+      <article class="producto-card">
+        <span class="producto-etiqueta">PRODUCTO OFICIAL</span>
+        <div class="producto-img-box">
+          <img src="img/pack 12 unidades.jpeg" alt="Caja Federal 12 Alfajores">
+        </div>
+        <h3>CAJA FEDERAL X 12 UNIDADES</h3>
+        <p class="producto-desc">Surtido exclusivo con dulce de leche repostero, fruta, mousse de chocolate y cobertura de merengue.</p>
+        <p class="producto-precio">$22.000</p>
+        <a href="pago.html" class="boton-ovalado boton-tienda">COMPRAR</a>
+      </article>
+
+      <!-- producto 5 -->
+      <article class="producto-card">
+        <span class="producto-etiqueta">EDICIÓN LIMITADA</span>
+        <div class="producto-img-box">
+          <img src="img/pack edicion especial.jpeg" alt="Caja Selección Campeones">
+        </div>
+        <h3>CAJA SELECCIÓN CAMPEONES X 6</h3>
+        <p class="producto-desc">Los 6 alfajores ganadores de la edición anterior reunidos en un estuche rígido de colección.</p>
+        <p class="producto-precio">$13.500</p>
+        <a href="pago.html" class="boton-ovalado boton-tienda">COMPRAR</a>
+      </article>
+
+      <!-- producto 6 -->
+      <article class="producto-card">
+        <span class="producto-etiqueta">CAPACITACIÓN</span>
+        <div class="producto-img-box">
+          <img src="img/descarga (46).jpeg" alt="Taller Maestro Alfajorero">
+        </div>
+        <h3>WORKSHOP MAESTRO ALFAJORERO</h3>
+        <p class="producto-desc">Taller práctico de 2 horas con maestros pasteleros. Incluye delantal oficial, recetario y entrada.</p>
+        <p class="producto-precio">$25.000</p>
+        <a href="pago.html" class="boton-ovalado boton-tienda">COMPRAR</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="pie-pagina">
+    <p>Expo Alfajores Argentinos - La Rural 2026</p>
+    <p>Contacto: info@expoalfajores.com.ar | Tel: (011) 4567-8900</p>
+  </footer>
+
+  <script>
+    // Cierre automatico del menu hamburguesa
+    document.querySelectorAll('.menu-nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('menu-toggle').checked = false;
+      });
+    });
+
+    // Guardar el producto elegido
+    document.querySelectorAll('.boton-tienda').forEach(boton => {
+      boton.addEventListener('click', () => {
+        const card = boton.closest('article') || boton.parentElement;
+        const nombre = card.querySelector('h3') ? card.querySelector('h3').textContent.trim() : 'Producto Expo Alfajores';
+        let precio = '$10.000';
+
+        card.querySelectorAll('p, span, strong, div').forEach(el => {
+          const texto = el.textContent.trim();
+          if (texto.startsWith('$') && texto.length < 15) {
+            precio = texto;
+          }
+        });
+
+        localStorage.setItem('expo_producto', JSON.stringify({ nombre, precio }));
+      });
+    });
+  </script>
+</body>
+</html>

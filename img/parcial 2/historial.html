@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Órdenes - Expo Alfajores Argentinos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- navegacion -->
+  <header class="navegacion">
+    <a href="https://www.larural.com.ar" target="_blank" class="logo">
+      <strong>LA RURAL</strong><br>
+      <span>PREDIO FERIAL BUENOS AIRES</span>
+    </a>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-icono" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="menu-nav">
+      <ul>
+        <li><a href="index.html#inicio">INICIO</a></li>
+        <li><a href="index.html#evento">EVENTO</a></li>
+        <li><a href="index.html#que-es">¿QUÉ ES?</a></li>
+        <li><a href="index.html#info-importante">INFO</a></li>
+        <li><a href="index.html#expositores">EXPOSITORES</a></li>
+        <li><a href="index.html#dudas">DUDAS</a></li>
+        <li><a href="tienda.html">TIENDA</a></li>
+        <li><a href="historial.html">MIS ÓRDENES</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- encabezado historial -->
+  <section class="seccion historial-encabezado">
+    <h1 class="tienda-titulo">MIS <em>ÓRDENES</em></h1>
+    <p class="tienda-bajada">CONSULTÁ EL ESTADO DE TUS ENTRADAS ANTICIPADAS, COMPROBANTES DE PAGO Y RESERVAS DE PRODUCTOS PARA RETIRAR EN EL PREDIO.</p>
+  </section>
+
+  <!-- listado de ordenes -->
+  <section class="seccion historial-contenido">
+    <div class="ordenes-lista">
+
+      <!-- orden 1 -->
+      <article class="orden-card">
+        <div class="orden-cabecera">
+          <div>
+            <span class="producto-etiqueta">ORDEN #EXP-2026-0842</span>
+            <p class="orden-fecha">Realizada el 28 de Septiembre, 2026</p>
+          </div>
+          <span class="orden-estado estado-confirmada">CONFIRMADA</span>
+        </div>
+
+        <div class="orden-cuerpo">
+          <div class="orden-info-producto">
+            <h3>PACK ENTRADAS 2 X $10.000</h3>
+            <p>Jornada: Sábado 3 de Octubre • Modalidad: E-Ticket Digital (QR)</p>
+            <p>Medio de pago: Tarjeta de Crédito / Débito</p>
+          </div>
+          <div class="orden-total">
+            <span>TOTAL ABONADO</span>
+            <strong>$10.000</strong>
+          </div>
+        </div>
+      </article>
+
+      <!-- orden 2 -->
+      <article class="orden-card">
+        <div class="orden-cabecera">
+          <div>
+            <span class="producto-etiqueta">ORDEN #EXP-2026-0619</span>
+            <p class="orden-fecha">Realizada el 15 de Septiembre, 2026</p>
+          </div>
+          <span class="orden-estado estado-retiro">LISTA PARA RETIRAR</span>
+        </div>
+
+        <div class="orden-cuerpo">
+          <div class="orden-info-producto">
+            <h3>CAJA FEDERAL X 12 UNIDADES</h3>
+            <p>Punto de entrega: Stand Oficial Pabellón 8 • Presentar DNI</p>
+            <p>Medio de pago: Mercado Pago</p>
+          </div>
+          <div class="orden-total">
+            <span>TOTAL ABONADO</span>
+            <strong>$22.000</strong>
+          </div>
+        </div>
+      </article>
+
+      <!-- orden 3 -->
+      <article class="orden-card">
+        <div class="orden-cabecera">
+          <div>
+            <span class="producto-etiqueta">ORDEN #EXP-2026-0412</span>
+            <p class="orden-fecha">Realizada el 02 de Septiembre, 2026</p>
+          </div>
+          <span class="orden-estado estado-confirmada">CONFIRMADA</span>
+        </div>
+
+        <div class="orden-cuerpo">
+          <div class="orden-info-producto">
+            <h3>WORKSHOP MAESTRO ALFAJORERO</h3>
+            <p>Domingo 4 de Octubre - 15:00 hs • Incluye entrada y delantal oficial</p>
+            <p>Medio de pago: Transferencia Bancaria</p>
+          </div>
+          <div class="orden-total">
+            <span>TOTAL ABONADO</span>
+            <strong>$25.000</strong>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="historial-acciones">
+      <a href="tienda.html" class="boton-ovalado boton-tienda">VOLVER A LA TIENDA</a>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="pie-pagina">
+    <p>Expo Alfajores Argentinos - La Rural 2026</p>
+    <p>Contacto: info@expoalfajores.com.ar | Tel: (011) 4567-8900</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.menu-nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('menu-toggle').checked = false;
+      });
+    });
+  </script>
+
+</body>
+</html>
